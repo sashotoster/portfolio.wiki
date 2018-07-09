@@ -1,4 +1,3 @@
-# Root setup
 ## Generic setup
 * hostname rys
 * nano /etc/hostname
