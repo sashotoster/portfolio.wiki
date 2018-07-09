@@ -1,8 +1,11 @@
 # Root setup
-## Hostname
+## Generic setup
 * hostname rys
-* sudo nano /etc/hostname
-* sudo nano /etc/hosts
+* nano /etc/hostname
+* nano /etc/hosts
+* apt update
+* apt upgrade
+
 ## Regular user
 * adduser webmaster
 * usermod -aG sudo webmaster
@@ -11,9 +14,7 @@
 * sudo nano /etc/ssh/sshd_config
 	* PermitRootLogin yes
 	* PasswordAuthentication no
-# Apps
-* sudo apt update
-* sudo apt upgrade
+
 ## Firewall && webserver
 * sudo apt install nginx
 * sudo ufw allow 'Nginx Full'
