@@ -13,6 +13,8 @@
 * sudo nano /etc/ssh/sshd_config
 	* PermitRootLogin yes
 	* PasswordAuthentication no
+* visudo 
+	* webmaster ALL=(ALL) NOPASSWD:ALL
 
 ## Firewall & webserver
 * sudo apt install nginx
