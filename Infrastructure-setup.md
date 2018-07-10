@@ -1,5 +1,5 @@
 ## Generic setup
-* hostname rys
+* hostname rys-1
 * nano /etc/hostname
 * nano /etc/hosts
 * apt update
