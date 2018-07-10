@@ -14,7 +14,7 @@
 	* PermitRootLogin yes
 	* PasswordAuthentication no
 
-## Firewall && webserver
+## Firewall & webserver
 * sudo apt install nginx
 * sudo ufw allow 'Nginx Full'
 * sudo ufw default deny incoming
