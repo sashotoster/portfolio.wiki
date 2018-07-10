@@ -1,11 +1,9 @@
-## Generic setup
+## Generic setup - host and user
 * hostname rys-1
 * nano /etc/hostname
 * nano /etc/hosts
 * apt update
 * apt upgrade
-
-## Regular user
 * adduser webmaster
 * usermod -aG sudo webmaster
 * sudo cp .ssh/authorized_keys /home/webmaster/.ssh
