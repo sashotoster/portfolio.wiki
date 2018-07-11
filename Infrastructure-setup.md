@@ -1,4 +1,4 @@
-## Generic setup - host and user
+### Generic setup - host and user
 ```
 hostname rys-1
 nano /etc/hostname
@@ -15,8 +15,7 @@ sudo nano /etc/ssh/sshd_config
 sudo visudo 
 	webmaster ALL=(ALL) NOPASSWD:ALL
 ```
-
-## Firewall & webserver
+### Firewall & webserver
 ```
 sudo apt install nginx
 sudo ufw allow 'Nginx Full'
@@ -26,12 +25,15 @@ sudo ufw allow ssh
 sudo ufw enable
 sudo ufw start
 ```
-
-## Apps
 ### RVM & Ruby
 ```
 sudo apt install gnupg2
 gpg2 --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 \curl -sSL https://get.rvm.io | bash -s stable --ruby
 gem install bundler
+```
+### Node
+```
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+sudo apt-get install -y nodejs
 ```
