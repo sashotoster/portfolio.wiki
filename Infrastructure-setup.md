@@ -11,7 +11,7 @@ sudo cp .ssh/authorized_keys /home/webmaster/.ssh
 chown webmaster:webmaster /home/webmaster/.ssh/authorized_keys
 sudo nano /etc/ssh/sshd_config
 	PermitRootLogin yes
-	* PasswordAuthentication no
+	PasswordAuthentication no
 sudo visudo 
 	webmaster ALL=(ALL) NOPASSWD:ALL
 ```
