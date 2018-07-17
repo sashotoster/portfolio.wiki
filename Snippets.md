@@ -1,7 +1,6 @@
-### SSH agent
+### Deployment
 ```
-eval `ssh-agent`
-ssh-add
+bundle exec cap deploy
 ```
 
 ### Webserver management:
