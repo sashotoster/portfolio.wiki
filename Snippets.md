@@ -6,11 +6,13 @@ bundle exec cap deploy
 
 ### Webserver management:
 ```
-sudo systemctl stop nginx
-sudo systemctl start nginx
-sudo systemctl restart nginx
-sudo systemctl reload nginx
+sudo systemctl <command> <service>
+
 ```
+services: `nginx`
+commands: `start/stop/restart/reload`
+
+
 Frontend build
 ```
 npm install
