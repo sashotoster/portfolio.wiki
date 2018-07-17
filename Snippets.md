@@ -1,6 +1,6 @@
 ### Deployment
-```
 Add ssh agent ~/.zshrc first
+```
 bundle exec cap deploy
 ```
 
