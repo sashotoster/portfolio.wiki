@@ -18,9 +18,11 @@ sudo visudo
 ### Firewall & webserver
 ```
 sudo apt install nginx
-sudo ufw allow 'Nginx Full'
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
+sudo ufw allow 'Nginx Full'
+sudo ufw allow 8080
+sudo ufw allow 8081
 sudo ufw allow ssh
 sudo ufw enable
 sudo ufw start
