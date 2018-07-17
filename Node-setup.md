@@ -43,5 +43,5 @@ sudo npm install -g npm
 sudo apt install git
 sudo apt autoremove
 ssh-keyscan github.com >> ~/.ssh/known_hosts
-nano ~/.bashrc # export VARNAME=value
+nano ~/.bashrc # ~/.zshrc
 ```
