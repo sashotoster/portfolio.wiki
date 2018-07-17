@@ -15,9 +15,8 @@ sudo nano /etc/ssh/sshd_config
 sudo visudo 
 	webmaster ALL=(ALL) NOPASSWD:ALL
 ```
-### Firewall & webserver
+### Firewall & security
 ```
-sudo apt install nginx
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
 sudo ufw allow 'Nginx Full'
@@ -26,6 +25,7 @@ sudo ufw allow 8081
 sudo ufw allow ssh
 sudo ufw enable
 sudo ufw start
+ssh-keyscan github.com >> ~/.ssh/known_hosts
 ```
 ### RVM & Ruby
 ```
@@ -42,8 +42,8 @@ sudo npm install -g npm
 ```
 ### Misc
 ```
+sudo apt install nginx
 sudo apt install git
 sudo apt autoremove
-ssh-keyscan github.com >> ~/.ssh/known_hosts
 nano ~/.bashrc # ~/.zshrc
 ```
