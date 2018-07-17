@@ -11,6 +11,12 @@ sudo systemctl start nginx
 sudo systemctl restart nginx
 sudo systemctl reload nginx
 ```
+```
+npm install
+npm run-script build
+```
+
+
 ### Memory leak
 ```
 sudo systemctl restart systemd-journald
