@@ -3,7 +3,6 @@ Add ssh agent ~/.zshrc first
 ```
 ssh webmaster@rys.me
 bundle exec cap deploy
-
 ```
 * Webserver management: `sudo systemctl <command> <service>`
 * services: `nginx`
