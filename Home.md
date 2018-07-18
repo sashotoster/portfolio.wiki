@@ -1,20 +1,21 @@
 ### Node management
 Add ssh agent ~/.zshrc first
 ```
+ssh webmaster@rys.me
 bundle exec cap deploy
-ruby server.rb
+
 ```
 * Webserver management: `sudo systemctl <command> <service>`
 * services: `nginx`
 * commands: `start/stop/restart/reload`
 
 
-Frontend build
+Build and startup
 ```
 npm install
 npm run-script build
+ruby server.rb
 ```
-
 
 ### Memory leak
 ```
