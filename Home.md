@@ -2,6 +2,7 @@
 Add ssh agent ~/.zshrc first
 ```
 bundle exec cap deploy
+ruby server.rb
 ```
 * Webserver management: `sudo systemctl <command> <service>`
 * services: `nginx`
