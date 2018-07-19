@@ -16,7 +16,8 @@ npm run-script build
 ruby server.rb
 ```
 
-### Memory leak
+### Memory leak provisionary
 ```
+sudo nano /etc/systemd/journald.conf # Storage=none
 sudo systemctl restart systemd-journald
 ```
