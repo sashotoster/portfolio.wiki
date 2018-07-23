@@ -44,5 +44,5 @@ sudo npm install -g npm
 sudo apt install nginx
 sudo apt install git
 sudo apt autoremove
-nano ~/.bashrc # ~/.zshrc
+nano ~/.bashrc # ~/.zshrc for PORTFOLIO_ENV var
 ```
