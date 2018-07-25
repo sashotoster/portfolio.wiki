@@ -14,9 +14,16 @@ sudo nano /etc/ssh/sshd_config
 	PasswordAuthentication no
 sudo visudo 
 	webmaster ALL=(ALL) NOPASSWD:ALL
-loginctl enable-linger webmaster
 ```
-### Firewall & security
+### User setup && security
+```
+ssh-keyscan github.com >> ~/.ssh/known_hosts
+loginctl enable-linger webmaster
+nano ~/.bashrc # ~/.zshrc
+	# In the beginning:
+	export PORTFOLIO_ENV="production"
+```
+### Firewall
 ```
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
@@ -25,7 +32,6 @@ sudo ufw allow 8080
 sudo ufw allow ssh
 sudo ufw enable
 sudo ufw start
-ssh-keyscan github.com >> ~/.ssh/known_hosts
 ```
 ### RVM & Ruby
 ```
@@ -40,12 +46,9 @@ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 sudo npm install -g npm
 ```
-### Misc
+### Dependencies
 ```
 sudo apt install nginx
 sudo apt install git
 sudo apt autoremove
-nano ~/.bashrc # ~/.zshrc
-	# In the beginning:
-	export PORTFOLIO_ENV="production"
 ```
