@@ -46,5 +46,6 @@ sudo apt install nginx
 sudo apt install git
 sudo apt autoremove
 nano ~/.bashrc # ~/.zshrc
+	# In the beginning:
 	export PORTFOLIO_ENV="production"
 ```
