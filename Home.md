@@ -12,7 +12,7 @@ bundle exec cap deploy
 Build and startup
 ```
 npm install
-npm run-script build
+npm run-script build # start
 ruby server.rb
 ```
 
