@@ -1,4 +1,4 @@
-### Generic setup - host and user
+### Generic setup - root
 ```
 hostname rys-1
 nano /etc/hostname
@@ -15,7 +15,7 @@ sudo nano /etc/ssh/sshd_config
 sudo visudo 
 	webmaster ALL=(ALL) NOPASSWD:ALL
 ```
-### User setup && security
+### User setup & security
 ```
 ssh-keyscan github.com >> ~/.ssh/known_hosts
 loginctl enable-linger webmaster
