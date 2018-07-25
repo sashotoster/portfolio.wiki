@@ -14,6 +14,7 @@ sudo nano /etc/ssh/sshd_config
 	PasswordAuthentication no
 sudo visudo 
 	webmaster ALL=(ALL) NOPASSWD:ALL
+loginctl enable-linger webmaster
 ```
 ### Firewall & security
 ```
@@ -44,5 +45,6 @@ sudo npm install -g npm
 sudo apt install nginx
 sudo apt install git
 sudo apt autoremove
-nano ~/.bashrc # ~/.zshrc for PORTFOLIO_ENV var
+nano ~/.bashrc # ~/.zshrc
+	export PORTFOLIO_ENV="production"
 ```
