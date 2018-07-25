@@ -46,7 +46,7 @@ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 sudo npm install -g npm
 ```
-### Dependencies
+### Other dependencies
 ```
 sudo apt install nginx
 sudo apt install git
