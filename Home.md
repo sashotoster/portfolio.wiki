@@ -11,7 +11,7 @@ bundle exec cap deploy
 
 Build and startup
 ```
-ruby server.rb
+bundle exec ruby server.rb
 bundle exec pry -I . -r server.rb
 
 npm install
