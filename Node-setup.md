@@ -8,8 +8,7 @@ apt upgrade
 adduser webmaster
 usermod -aG sudo webmaster
 sudo cp .ssh/authorized_keys /home/webmaster/.ssh
-chown webmaster:webmaster /home/webmaster/.ssh/
-chown webmaster:webmaster /home/webmaster/.ssh/authorized_keys
+chown -R webmaster:webmaster /home/webmaster/.ssh
 sudo nano /etc/ssh/sshd_config
 	PermitRootLogin yes
 	PasswordAuthentication no
