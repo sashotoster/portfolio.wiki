@@ -11,9 +11,11 @@ bundle exec cap deploy
 
 Build and startup
 ```
+ruby server.rb
+bundle exec pry -I . -r server.rb
+
 npm install
 npm run-script build # start
-ruby server.rb
 ```
 
 ### Memory leak provisionary
