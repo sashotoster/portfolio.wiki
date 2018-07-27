@@ -1,4 +1,4 @@
-`rvm thing`
+`rvm alias create portfolio ruby-2.5.1@default`
 
 `sudo touch /etc/systemd/system/portfolio.service`
 
