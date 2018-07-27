@@ -37,4 +37,22 @@ server {
     client_max_body_size 4G;
     keepalive_timeout 10;
 }
-````
+```
+```
+server {
+    listen       ...;
+    ...
+    location / {
+        proxy_pass http://127.0.0.1:8080;
+    }
+    
+    location /blog {
+        proxy_pass http://127.0.0.1:8181;
+    }
+
+    location /mail {
+        proxy_pass http://127.0.0.1:8282;
+    }
+    ...
+}
+```
