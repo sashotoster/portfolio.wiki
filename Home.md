@@ -22,4 +22,5 @@ npm run-script build # start
 ```
 sudo nano /etc/systemd/journald.conf # Storage=none
 sudo systemctl restart systemd-journald
+# Currently enabled
 ```
