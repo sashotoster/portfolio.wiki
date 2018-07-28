@@ -13,6 +13,7 @@ sudo systemctl enable backend.service
 ```
 ## Service config
 ```
+
 [Unit]
 Description=Portfolio Backend Service
 After=network.target
@@ -26,7 +27,9 @@ Restart=always
 RestartSec=10
 KillMode=mixed
 SyslogIdentifier=backend
-PIDFile=/home/webmaster/portfolio/shared/pids/portfolio.pid
+TimeoutSec=30
+#Environment=ONE='one' "TWO='two two' too" THREE=
+#EnvironmentFile=/path/to/file/with/variables
 
 [Install]
 WantedBy=multi-user.target
