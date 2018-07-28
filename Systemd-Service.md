@@ -1,8 +1,8 @@
 `rvm alias create portfolio ruby-2.5.1@default`
 
-`sudo touch /etc/systemd/system/portfolio.service`
+`sudo touch /etc/systemd/system/backend.service`
 
-`sudo nano /etc/systemd/system/portfolio.service`
+`sudo nano /etc/systemd/system/backend.service`
 
 ```
 [Unit]
