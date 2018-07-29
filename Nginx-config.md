@@ -1,4 +1,10 @@
 ```
+sudo nano /etc/nginx/nginx.conf
+    # server_names_hash_bucket_size 64;
+sudo rm /etc/nginx/sites-enabled/default
+```
+
+```
 server {
    listen 80 default_server;
    root /var/www/[Your repo name]/build;
@@ -43,16 +49,11 @@ server {
     listen       ...;
     ...
     location / {
-        proxy_pass http://127.0.0.1:8080;
-    }
-    
-    location /blog {
         proxy_pass http://127.0.0.1:8181;
     }
-
-    location /mail {
-        proxy_pass http://127.0.0.1:8282;
+    
+    location /api {
+        proxy_pass http://127.0.0.1:8080;
     }
-    ...
 }
 ```
