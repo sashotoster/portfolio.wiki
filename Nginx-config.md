@@ -46,16 +46,3 @@ server {
     keepalive_timeout 10;
 }
 ```
-```
-server {
-    listen       ...;
-    ...
-    location / {
-        proxy_pass http://127.0.0.1:8181;
-    }
-    
-    location /api {
-        proxy_pass http://127.0.0.1:8080;
-    }
-}
-```
