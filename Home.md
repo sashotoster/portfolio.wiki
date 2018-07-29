@@ -5,7 +5,7 @@ ssh webmaster@rys.me
 bundle exec cap deploy
 ```
 * Webserver management: `sudo systemctl <command> <service>`
-* services: `nginx`
+* services: `nginx`, `backend`
 * commands: `start/stop/restart/reload`
 
 
