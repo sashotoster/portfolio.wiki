@@ -10,26 +10,22 @@ sudo ln -s /etc/nginx/sites-available/alexandra /etc/nginx/sites-enabled/alexand
 ## Server block
 ```
 server {
+    server_name rys.me;
+    return 302 $scheme://alexandra.rys.me$request_uri;
+}
+server {
   server_name alexandra.rys.me;
-
   root /home/webmaster/portfolio/current/client/build/;
   index index.html;
-
   location /api {
     proxy_pass http://unix:/home/webmaster/portfolio/current/tmp/puma.sock;
   }
-
-
   error_page 404 = @not_found;
   location @not_found {
     return 302 /;
   }
 }
 
-server {
-    server_name rys.me;
-    return 302 $scheme://alexandra.rys.me$request_uri;
-}
 ```
 ## GZIP
 ```
