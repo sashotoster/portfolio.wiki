@@ -47,4 +47,7 @@ server {
         client_header_timeout 12;
         keepalive_timeout 15;
         send_timeout 10;
+
+        access_log off;
+        error_log off;
 ```
