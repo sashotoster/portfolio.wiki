@@ -18,8 +18,10 @@ server {
   root /home/webmaster/portfolio/current/client/build/;
   index index.html;
 
-  location ~* .(jpg|jpeg|png|gif|ico|css|js)$ {
-    expires 365d;
+  location ~* .(svg|jpg|jpeg|png|gif|ico|css|js)$ {
+    access_log off;
+    log_not_found off;
+    expires max;
   }
 
   location /api {
