@@ -33,11 +33,17 @@ server {
 ```
 ## Optimizations
 ```
+        gzip_static on;
         gzip on;
-        gzip_min_length 1024;
-        gzip_comp_level 2;
-        gzip_proxied expired no-cache no-store private auth;
-        gzip_types text/plain text/css text/xml text/javascript application/javascript application/xml;
+        gzip_disable "msie6";
+        gzip_http_version 1.1;
+        gzip_vary on;
+        gzip_proxied any;
+        gzip_buffers 32 8k;
+        gzip_min_length 256;
+        gzip_comp_level 9;
+        gzip_types text/plain application/json text/css text/xml text/javascript application/javascript application/xml application/vnd.ms-fontobject application/x-font-ttf font/opentype image/svg+xml image/x-icon;
+
 
         client_body_buffer_size 10K;
         client_header_buffer_size 1k;
