@@ -47,7 +47,7 @@ sudo npm install -g npm
 sudo npm cache clean -f
 sudo npm install -g n
 sudo n stable
-# 10.8 is on prod
+# node 10.8 is on prod
 ```
 ### Other dependencies
 ```
