@@ -24,7 +24,7 @@ npm run-script start              # Frontend
 ```
 sudo nano /etc/systemd/journald.conf # Storage=none
 sudo systemctl restart systemd-journald
-
+```
 ### Local 
 ```
 nano ~/.zshrc
