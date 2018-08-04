@@ -1,5 +1,4 @@
 ### Node management
-Add ssh agent ~/.zshrc first `ssh-add ~/.ssh/id_rsa &>/dev/null`
 ```
 bundle exec cap deploy
 ssh webmaster@rys.me
@@ -25,5 +24,11 @@ npm run-script start              # Frontend
 ```
 sudo nano /etc/systemd/journald.conf # Storage=none
 sudo systemctl restart systemd-journald
-# Currently enabled
+
+### Local 
 ```
+nano ~/.zshrc
+     ssh-add ~/.ssh/id_rsa &>/dev/null
+rvm rvmrc warning ignore allGemfiles
+```
+Dependencies: `NPM, RVM, Ruby, Bundler`
