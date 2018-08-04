@@ -43,11 +43,10 @@ rvm rvmrc warning ignore allGemfiles
 ```
 curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
-sudo npm install -g npm
 sudo npm cache clean -f
 sudo npm install -g n
-sudo n stable
-# node 10.8 is on prod
+sudo n stable           # node 10.8 
+sudo npm install -g npm # npm 6.3
 ```
 ### Other dependencies
 ```
