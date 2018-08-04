@@ -1,5 +1,5 @@
 ### Node management
-Add ssh agent ~/.zshrc first
+Add ssh agent ~/.zshrc first `ssh-add ~/.ssh/id_rsa &>/dev/null`
 ```
 bundle exec cap deploy
 ssh webmaster@rys.me
