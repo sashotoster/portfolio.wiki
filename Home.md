@@ -12,7 +12,7 @@ bundle exec puma
 
 Build and startup
 ```
-bundle exec ruby server.rb
+bundle exec puma
 bundle exec pry -I . -r server.rb
 
 npm install
