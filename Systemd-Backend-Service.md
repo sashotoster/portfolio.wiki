@@ -10,6 +10,7 @@ echo $rvm_path/wrappers/backend # To get paths
 sudo touch /etc/systemd/system/backend.service
 sudo nano /etc/systemd/system/backend.service
 sudo systemctl enable backend.service
+sudo systemctl daemon-reload
 ```
 ## Service config
 ```
