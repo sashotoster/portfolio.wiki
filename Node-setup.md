@@ -55,7 +55,7 @@ sudo apt install git
 sudo apt autoremove
 gem install bundler
 ```
-### Linked files
+### Linked files creation
 ```
 touch ~/portfolio/shared/.env
 nano ~/portfolio/shared/.env
