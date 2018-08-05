@@ -46,7 +46,7 @@ server {
         gzip_buffers 32 8k;
         gzip_min_length 256;
         gzip_comp_level 9;
-        gzip_types text/html text/plain application/json text/css text/xml text/javascript application/javascript application/xml application/vnd.ms-fontobject application/x-font-ttf font/opentype image/svg+xml image/x-icon;
+        gzip_types text/plain application/json text/css text/xml text/javascript application/javascript application/xml application/vnd.ms-fontobject application/x-font-ttf font/opentype image/svg+xml image/x-icon;
 
 
         client_body_buffer_size 10K;
