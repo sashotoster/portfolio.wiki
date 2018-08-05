@@ -23,7 +23,6 @@ After=network.target
 Type=simple
 User=webmaster
 WorkingDirectory=/home/webmaster/portfolio/current
-#ExecStart=/home/webmaster/.rvm/wrappers/backend/bundle exec puma
 ExecStart=/home/webmaster/.rvm/rubies/default/bin/ruby bin/server
 Restart=always
 RestartSec=10
