@@ -55,3 +55,12 @@ sudo apt install git
 sudo apt autoremove
 gem install bundler
 ```
+### Linked files
+```
+touch ~/portfolio/shared/.env
+nano ~/portfolio/shared/.env
+  # RACK_ENV=development
+touch ~/portfolio/shared/client/.env
+nano ~/portfolio/shared/client/.env
+  # NODE_ENV=development
+```
