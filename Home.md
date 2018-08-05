@@ -7,17 +7,17 @@ ssh webmaster@rys.me
 * services: `nginx`, `backend`
 * commands: `start/stop/restart/reload`
 
-### Build
+### Build on compile time
 ```
+bundle install
 npm install
 npm run-script build
-bundle install
 ```
 ### Startup
 ```
-bundle exec pry -I . -r server.rb # Console
-bundle exec puma                  # Backend
-npm run-script start              # Frontend
+bin/console           # Console
+bin/server            # Backend
+npm run-script start  # Frontend
 ```
 
 ### Memory leak provisionary
