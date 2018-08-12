@@ -52,6 +52,7 @@ sudo npm install -g npm # npm 6.3
 ```
 sudo apt install nginx
 sudo apt install git
+sudo apt install zopfli
 sudo apt autoremove
 gem install bundler
 ```
