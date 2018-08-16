@@ -64,5 +64,5 @@ nano ~/portfolio/shared/.env
 touch ~/portfolio/shared/client/.env
 nano ~/portfolio/shared/client/.env
   # NODE_ENV=development
-bundle exec cap deploy:symlinks
+bundle exec cap deploy:infra
 ```
