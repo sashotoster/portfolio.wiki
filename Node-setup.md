@@ -70,4 +70,5 @@ bundle exec cap deploy:infra
 ```
 wget "https://github.com/papertrail/remote_syslog2/releases/download/v0.20/remote-syslog2_0.20_amd64.deb"
 sudo dpkg -i remote-syslog2_0.20_amd64.deb
+sudo systemctl enable remote_syslog
 ```
