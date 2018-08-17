@@ -66,3 +66,8 @@ nano ~/portfolio/shared/client/.env
   # NODE_ENV=development
 bundle exec cap deploy:infra
 ```
+## Papertrail
+```
+wget "https://github.com/papertrail/remote_syslog2/releases/download/v0.20/remote-syslog2_0.20_amd64.deb"
+sudo dpkg -i remote-syslog2_0.20_amd64.deb
+```
