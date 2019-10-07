@@ -22,6 +22,7 @@ loginctl enable-linger webmaster
 nano ~/.bashrc # ~/.zshrc
 	# In the beginning:
 	export PORTFOLIO_ENV="production"
+        export EDITOR="nano"
 ```
 ### Firewall
 ```
