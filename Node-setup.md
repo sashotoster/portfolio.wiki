@@ -33,6 +33,11 @@ sudo ufw allow 'Nginx Full'
 sudo ufw enable
 sudo ufw start
 ```
+### Digital Ocean console access
+```
+wget -qO- https://repos-droplet.digitalocean.com/install.sh | sudo bash
+```
+
 ### RVM & Ruby
 ```
 sudo apt install gnupg2
