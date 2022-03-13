@@ -42,6 +42,11 @@ sudo ufw allow 1024:65535/udp
 wget -qO- https://repos-droplet.digitalocean.com/install.sh | sudo bash
 ```
 
+### AWS Outline server
+```
+sudo bash -c "$(wget -qO- https://raw.githubusercontent.com/Jigsaw-Code/outline-server/master/src/server_manager/install_scripts/install_server.sh)"
+```
+
 ### RVM & Ruby
 ```
 sudo apt install gnupg2
