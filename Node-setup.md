@@ -32,6 +32,10 @@ sudo ufw allow ssh
 sudo ufw allow 'Nginx Full'
 sudo ufw enable
 sudo ufw start
+
+# Amazon outline
+sudo ufw allow 1024:65535/tcp
+sudo ufw allow 1024:65535/udp
 ```
 ### Digital Ocean console access
 ```
